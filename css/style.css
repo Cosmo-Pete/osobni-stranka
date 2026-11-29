@@ -282,7 +282,41 @@ html {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --bg: #ffffff;
+    --text: #000000;
+    --muted: #000000;
+    --link: #00338a;
+    --card-bg: #ffffff;
+    --card-border: #000000;
+    --table-head: #e6e6e6;
+    --header-bg: #000000;
+    --header-text: #ffffff;
+  }
+
+  body,
+  .site-header,
+  .card {
+    background-image: none;
+  }
+
+  .card {
+    border-width: 0.125rem;
+    box-shadow: none;
+    backdrop-filter: none;
+    animation: none;
+  }
+
+  th,
+  td {
+    border-width: 0.125rem;
+    border-color: var(--text);
+  }
+
+  a {
+    text-decoration: underline;
+    text-decoration-thickness: 0.125rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
