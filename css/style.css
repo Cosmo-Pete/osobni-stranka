@@ -201,15 +201,67 @@ html {
 }
 
 @media (min-width: 40em) {
-  /* TODO */
+  .site-header {
+    padding: 2rem;
+  }
+
+  .site-header h1 {
+    font-size: 2.25rem;
+  }
+
+  .site-header nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+  }
+
+  main {
+    padding: 1.5rem 2rem;
+  }
+
+  #o-mne {
+    display: grid;
+    grid-template-columns: 12rem 1fr;
+    column-gap: 1.5rem;
+    align-items: start;
+  }
+
+  #o-mne h2 {
+    grid-column: 1 / -1;
+  }
+
+  #o-mne img {
+    margin-top: 0;
+  }
 }
 
 @media (min-width: 60em) {
-  /* TODO */
+  #projekty {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+
+  #projekty > h2,
+  #projekty > h3,
+  #projekty > table {
+    grid-column: 1 / -1;
+  }
+
+  #projekty > .card {
+    margin-block: 0;
+  }
 }
 
 @media (min-width: 80em) {
-  /* TODO */
+  html {
+    font-size: 112.5%;
+  }
+
+  main,
+  footer {
+    max-width: 75rem;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
