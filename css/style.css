@@ -127,11 +127,15 @@ address {
 }
 
 /* Tabulka */
+.table-wrap {
+  overflow-x: auto;
+}
+
 table {
   width: 100%;
+  min-width: 34rem;
   margin-top: 0.5rem;
   border-collapse: collapse;
-  table-layout: fixed;
 }
 
 caption {
@@ -146,7 +150,6 @@ td {
   border: 0.0625rem solid var(--card-border);
   text-align: left;
   vertical-align: top;
-  overflow-wrap: anywhere;
 }
 
 thead th {
@@ -256,7 +259,7 @@ a:hover {
 
   #projekty > h2,
   #projekty > h3,
-  #projekty > table {
+  #projekty > .table-wrap {
     grid-column: 1 / -1;
   }
 
