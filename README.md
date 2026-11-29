@@ -4,9 +4,13 @@ Osobní webová stránka Petra Pospíchala: úvod, sekce O mně, tři projekty, 
 
 ## Odkazy
 
-- Nasazená stránka: https://Cosmo-Pete.github.io/osobni-stranka/
+- Nasazená stránka (GitHub Pages): https://Cosmo-Pete.github.io/osobni-stranka/
 - Repozitář: https://github.com/Cosmo-Pete/osobni-stranka
 - Zpráva o přístupnosti: [ACCESSIBILITY.md](ACCESSIBILITY.md)
+
+## Nasazení
+
+Stránka je nasazená na GitHub Pages pomocí GitHub Actions (workflow `.github/workflows/pages.yml`) při každém pushi na větev `main`.
 
 ## Media rules
 

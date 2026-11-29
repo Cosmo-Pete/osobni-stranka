@@ -1,7 +1,7 @@
 # Zpráva o přístupnosti
 
-Příklady řádků nahraďte vlastními výsledky. Zapište alespoň tři skutečné nálezy
-a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`).
+Zpráva shrnuje testování přístupnosti osobní stránky: výsledky nástrojů, nalezené
+problémy s hashi commitů, které je opravily, test media rules a kritéria WCAG 2.2.
 
 ## Výsledky nástrojů
 
@@ -102,7 +102,7 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 | 3.2.2 | On Input | A | Nevztahuje se | Na stránce nejsou vstupní pole ani formuláře. |
 | 3.2.3 | Consistent Navigation | AA | Splněno | Je jen jedna stránka s jednou navigací. |
 | 3.2.4 | Consistent Identification | AA | Splněno | Stejné prvky se chovají a vypadají stejně, např. všechny karty projektů. |
-| 3.2.6 | Consistent Help (nové) | A | Nevztahuje se | Na stránce není nápověda ani kontaktní mechanismus opakovaný na více stránkách (jedna stránka). |
+| 3.2.6 | Consistent Help (nové) | A | Nevztahuje se | Stránka je jediná a nemá opakovanou nápovědu ani kontaktní mechanismus napříč více stránkami. |
 | 3.3.1 | Error Identification | A | Nevztahuje se | Na stránce nejsou formuláře. |
 | 3.3.2 | Labels or Instructions | A | Nevztahuje se | Na stránce nejsou formuláře. |
 | 3.3.3 | Error Suggestion | AA | Nevztahuje se | Na stránce nejsou formuláře. |
