@@ -7,15 +7,17 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
-| Lighthouse (Accessibility) | TODO | TODO |
-| WAVE (Errors a Contrast Errors) | TODO | TODO |
+| Lighthouse (Accessibility) | 100 (měřeno lokálně v Chrome před opravami) | 100 (24/24 úspěšných kontrol, 0 selhání) |
+| WAVE (Errors a Contrast Errors) | neměřeno, nálezy jsem našel vlastní kontrolou | 0 Errors, 0 Contrast Errors, 2 Alerts (Long alternative text u dvou delších popisů obrázků, záměrně ponecháno), AIM Score 10/10 |
 | Test klávesnicí | TODO | TODO |
 
 ## Nalezené problémy a jejich opravy
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
 | --- | --- | --- | --- |
-| Například: odkaz „Více“ bez popisu | WAVE | `a1b2c3d` | 2.4.4 |
+| Kontrast barvy odkazů byl jen 4,0 až 4,2 : 1 (potřeba 4,5 : 1) | Vlastní výpočet kontrastu barev odkazů vůči pozadí | `977e0b9` | 1.4.3 |
+| Cíl skip linku (`<main>`) nebylo možné fokusovat, takže po Enteru se fokus nepřesunul | Test klávesnicí a kontrola cíle odkazu | `b2dc6fe` | 2.4.1, 2.4.3 |
+| Tabulka při zoomu 400 % (320 px) lámala slova uprostřed a obsah se nevešel | Test šířky 320 px a zoomu 400 % | `2520d1f` | 1.4.10 |
 
 ## Test media rules
 
