@@ -9,7 +9,7 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 | --- | --- | --- |
 | Lighthouse (Accessibility) | 100 (měřeno lokálně v Chrome před opravami) | 100 (24/24 úspěšných kontrol, 0 selhání) |
 | WAVE (Errors a Contrast Errors) | neměřeno, nálezy jsem našel vlastní kontrolou | 0 Errors, 0 Contrast Errors, 2 Alerts (Long alternative text u dvou delších popisů obrázků, záměrně ponecháno), AIM Score 10/10 |
-| Test klávesnicí | TODO | TODO |
+| Test klávesnicí | Po Enteru na skip linku se fokus nepřesunul na obsah (nález `b2dc6fe`); tabulka při 320 px nešla posouvat (nález `2520d1f`) | Skip link se po prvním Tabu zobrazí a přesune fokus na obsah, všechny odkazy mají viditelný žlutý rámeček fokusu, tabulka se při 320 px dá posouvat šipkami, fokus se nikde nezasekne |
 
 ## Nalezené problémy a jejich opravy
 
