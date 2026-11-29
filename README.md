@@ -2,6 +2,12 @@
 
 Osobní webová stránka Petra Pospíchala: úvod, sekce O mně, tři projekty, přehled projektů, dovednosti a kontakt. Stránka je přístupná podle WCAG 2.2 (úroveň AA) a přizpůsobuje se nastavení prohlížeče.
 
+## Odkazy
+
+- Nasazená stránka: https://Cosmo-Pete.github.io/osobni-stranka/
+- Repozitář: https://github.com/Cosmo-Pete/osobni-stranka
+- Zpráva o přístupnosti: [ACCESSIBILITY.md](ACCESSIBILITY.md)
+
 ## Media rules
 
 | Pravidlo | Co se mění a proč |
