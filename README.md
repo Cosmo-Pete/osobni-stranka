@@ -9,3 +9,4 @@ Osobní webová stránka Petra Pospíchala: úvod, sekce O mně, tři projekty, 
 | Šířka okna (`min-width`, 40em, 60em, 80em) | Rozvržení roste od telefonu po široký monitor (navigace v řádku, projekty ve třech sloupcích), aby obsah vždy seděl na obrazovku bez vodorovného posuvníku. |
 | Tmavý režim (`prefers-color-scheme: dark`) | Stránka má světlé i tmavé schéma pomocí CSS proměnných a `color-scheme`, aby se přizpůsobila nastavení uživatele, šetřila oči i posuvníky a text měl v obou schématech dostatečný kontrast. |
 | Vyšší kontrast (`prefers-contrast: more`) | Text má kontrast na úrovni AAA, okraje jsou výraznější, odkazy podtržené a pozadí plné bez přechodů a stínů, aby byla stránka čitelná i pro uživatele se slabším zrakem. |
+| Omezený pohyb (`prefers-reduced-motion: reduce`) | Vypíná animaci karet, přechod odkazů a plynulé rolování, aby stránka nezpůsobovala nevolnost ani nepohodlí uživatelům citlivým na pohyb, a žádná informace se nepřenáší jen pohybem. |
