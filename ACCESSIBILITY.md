@@ -23,11 +23,11 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Nastavení | Co jsem při emulaci viděl | V pořádku |
 | --- | --- | --- |
-| prefers-color-scheme: dark | TODO | TODO |
-| prefers-contrast: more | TODO | TODO |
-| prefers-reduced-motion: reduce | TODO | TODO |
-| prefers-reduced-transparency: reduce | TODO | TODO |
-| forced-colors: active | TODO | TODO |
+| prefers-color-scheme: dark | Tmavé pozadí, světlý text, světlejší modré odkazy, tmavé karty | V pořádku, kontrast textu a odkazů zůstává dostatečný |
+| prefers-contrast: more | Čistě černý text na bílé, tmavší modré odkazy, černé 2px okraje karet, karty bez průhlednosti a rozmazání | V pořádku, okraje a text jsou výrazně čitelnější |
+| prefers-reduced-motion: reduce | Karty se při načtení neanimují a stránka se při kliknutí na odkaz v menu neposouvá plynule, ale skočí rovnou | V pořádku |
+| prefers-reduced-transparency: reduce | Karty v Projektech mají plné neprůsvitné pozadí a bez rozmazání | V pořádku, text na kartách je dobře čitelný |
+| forced-colors: active | Barvy převezme systém (černý text na bílém, okraje karet a odkazy v systémových barvách) | V pořádku, obsah zůstává čitelný |
 
 ## Kritéria WCAG 2.2 úrovně A a AA
 
