@@ -35,12 +35,10 @@ Specifikace: https://www.w3.org/TR/WCAG22/ (kritérium najdete podle čísla).
 Úrovně A a AA mají dohromady 55 kritérií (31 úrovně A a 24 úrovně AA). Kritérium
 4.1.1 Parsing bylo ve verzi 2.2 odstraněno, proto v tabulce není.
 
-U každého kritéria nahraďte TODO. Ve sloupci Stav ponechte jedno ze tří slov:
+Ve sloupci Stav je u každého kritéria jedno ze dvou slov:
 
-- **Splněno**: do posledního sloupce napište, kde a jak (například „všechny obrázky mají alt“).
-- **Nevztahuje se**: do posledního sloupce napište, proč (například „na stránce není video“).
-- **Nesplněno**: kritérium opravte a stav změňte. V odevzdané verzi nesmí zůstat žádné
-  Nesplněno ani TODO.
+- **Splněno**: v posledním sloupci je uvedeno, kde a jak je kritérium splněno.
+- **Nevztahuje se**: v posledním sloupci je uvedeno, proč se kritérium na stránku nevztahuje.
 
 Kritéria označená „nové“ přibyla ve verzi 2.2.
 
@@ -98,23 +96,23 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
-| 3.1.1 | Language of Page | A | TODO | TODO |
-| 3.1.2 | Language of Parts | AA | TODO | TODO |
-| 3.2.1 | On Focus | A | TODO | TODO |
-| 3.2.2 | On Input | A | TODO | TODO |
-| 3.2.3 | Consistent Navigation | AA | TODO | TODO |
-| 3.2.4 | Consistent Identification | AA | TODO | TODO |
-| 3.2.6 | Consistent Help (nové) | A | TODO | TODO |
-| 3.3.1 | Error Identification | A | TODO | TODO |
-| 3.3.2 | Labels or Instructions | A | TODO | TODO |
-| 3.3.3 | Error Suggestion | AA | TODO | TODO |
-| 3.3.4 | Error Prevention (Legal, Financial, Data) | AA | TODO | TODO |
-| 3.3.7 | Redundant Entry (nové) | A | TODO | TODO |
-| 3.3.8 | Accessible Authentication (Minimum) (nové) | AA | TODO | TODO |
+| 3.1.1 | Language of Page | A | Splněno | `<html lang="cs">`. |
+| 3.1.2 | Language of Parts | AA | Nevztahuje se | Celý text je česky, názvy projektů jsou vlastní jména. |
+| 3.2.1 | On Focus | A | Splněno | Fokus na prvek nevyvolá změnu kontextu. |
+| 3.2.2 | On Input | A | Nevztahuje se | Na stránce nejsou vstupní pole ani formuláře. |
+| 3.2.3 | Consistent Navigation | AA | Splněno | Je jen jedna stránka s jednou navigací. |
+| 3.2.4 | Consistent Identification | AA | Splněno | Stejné prvky se chovají a vypadají stejně, např. všechny karty projektů. |
+| 3.2.6 | Consistent Help (nové) | A | Nevztahuje se | Na stránce není nápověda ani kontaktní mechanismus opakovaný na více stránkách (jedna stránka). |
+| 3.3.1 | Error Identification | A | Nevztahuje se | Na stránce nejsou formuláře. |
+| 3.3.2 | Labels or Instructions | A | Nevztahuje se | Na stránce nejsou formuláře. |
+| 3.3.3 | Error Suggestion | AA | Nevztahuje se | Na stránce nejsou formuláře. |
+| 3.3.4 | Error Prevention (Legal, Financial, Data) | AA | Nevztahuje se | Na stránce se neodesílají žádná právní ani finanční data. |
+| 3.3.7 | Redundant Entry (nové) | A | Nevztahuje se | Na stránce se nezadávají žádné údaje opakovaně. |
+| 3.3.8 | Accessible Authentication (Minimum) (nové) | AA | Nevztahuje se | Na stránce není přihlašování. |
 
 ### 4 Robust (robustnost)
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
-| 4.1.2 | Name, Role, Value | A | TODO | TODO |
-| 4.1.3 | Status Messages | AA | TODO | TODO |
+| 4.1.2 | Name, Role, Value | A | Splněno | Používají se nativní prvky (odkazy, tabulka), vlastní ovládací prvky nejsou. Obal tabulky má `role="region"` a název. |
+| 4.1.3 | Status Messages | AA | Nevztahuje se | Na stránce se dynamicky nezobrazují stavové zprávy. |
