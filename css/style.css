@@ -1,3 +1,163 @@
+/* ===== Základní vzhled (mobile first, relativní jednotky) ===== */
+:root {
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --muted: #444b57;
+  --link: #0b4fb3;
+  --card-bg: rgba(243, 246, 251, 0.85);
+  --card-border: #c9d3e3;
+  --table-head: #e4ebf5;
+  --header-bg: #12355b;
+  --header-text: #ffffff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  overflow-wrap: break-word;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.15em;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.5rem;
+}
+
+h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+/* Hlavička a navigace */
+.site-header {
+  padding: 1.5rem 1rem;
+  background: var(--header-bg);
+  color: var(--header-text);
+}
+
+.site-header h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+}
+
+.site-header p {
+  margin: 0 0 1rem;
+}
+
+.site-header nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-header nav a {
+  display: block;
+  padding: 0.5rem 0;
+  color: var(--header-text);
+}
+
+/* Obsah */
+main {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+section {
+  margin-block: 1.5rem;
+}
+
+.card {
+  margin-block: 1rem;
+  padding: 1rem;
+  background: var(--card-bg);
+  border: 0.0625rem solid var(--card-border);
+  border-radius: 0.75rem;
+  box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(0.5rem);
+}
+
+.card img {
+  margin-top: 0.75rem;
+  border-radius: 0.5rem;
+}
+
+ul {
+  padding-left: 1.5rem;
+}
+
+address {
+  font-style: normal;
+}
+
+/* Tabulka */
+table {
+  width: 100%;
+  margin-top: 0.5rem;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+caption {
+  padding-bottom: 0.5rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.5rem;
+  border: 0.0625rem solid var(--card-border);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+thead th {
+  background: var(--table-head);
+}
+
+/* Patička */
+footer {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem;
+  color: var(--muted);
+}
+
 @media (min-width: 40em) {
   /* TODO */
 }
