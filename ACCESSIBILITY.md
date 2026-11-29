@@ -48,51 +48,51 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
-| 1.1.1 | Non-text Content | A | TODO | TODO |
-| 1.2.1 | Audio-only and Video-only (Prerecorded) | A | TODO | TODO |
-| 1.2.2 | Captions (Prerecorded) | A | TODO | TODO |
-| 1.2.3 | Audio Description or Media Alternative (Prerecorded) | A | TODO | TODO |
-| 1.2.4 | Captions (Live) | AA | TODO | TODO |
-| 1.2.5 | Audio Description (Prerecorded) | AA | TODO | TODO |
-| 1.3.1 | Info and Relationships | A | TODO | TODO |
-| 1.3.2 | Meaningful Sequence | A | TODO | TODO |
-| 1.3.3 | Sensory Characteristics | A | TODO | TODO |
-| 1.3.4 | Orientation | AA | TODO | TODO |
-| 1.3.5 | Identify Input Purpose | AA | TODO | TODO |
-| 1.4.1 | Use of Color | A | TODO | TODO |
-| 1.4.2 | Audio Control | A | TODO | TODO |
-| 1.4.3 | Contrast (Minimum) | AA | TODO | TODO |
-| 1.4.4 | Resize Text | AA | TODO | TODO |
-| 1.4.5 | Images of Text | AA | TODO | TODO |
-| 1.4.10 | Reflow | AA | TODO | TODO |
-| 1.4.11 | Non-text Contrast | AA | TODO | TODO |
-| 1.4.12 | Text Spacing | AA | TODO | TODO |
-| 1.4.13 | Content on Hover or Focus | AA | TODO | TODO |
+| 1.1.1 | Non-text Content | A | Splněno | Všechny 4 obrázky mají popisný `alt`; ikony ani dekorace na stránce nejsou. |
+| 1.2.1 | Audio-only and Video-only (Prerecorded) | A | Nevztahuje se | Na stránce není žádné audio ani video. |
+| 1.2.2 | Captions (Prerecorded) | A | Nevztahuje se | Na stránce nejsou videa se zvukem. |
+| 1.2.3 | Audio Description or Media Alternative (Prerecorded) | A | Nevztahuje se | Na stránce nejsou videa. |
+| 1.2.4 | Captions (Live) | AA | Nevztahuje se | Na stránce nejsou živé přenosy. |
+| 1.2.5 | Audio Description (Prerecorded) | AA | Nevztahuje se | Na stránce nejsou videa. |
+| 1.3.1 | Info and Relationships | A | Splněno | Sémantické prvky `header`, `nav`, `main`, `section`, `footer`, nadpisy h1 až h3, seznamy `ul`, tabulka s `caption` a `th`. |
+| 1.3.2 | Meaningful Sequence | A | Splněno | Pořadí v HTML odpovídá vizuálnímu pořadí (úvod, O mně, Projekty, Dovednosti, Kontakt). |
+| 1.3.3 | Sensory Characteristics | A | Splněno | Pokyny se nespoléhají na tvar, barvu ani polohu, žádné takové pokyny na stránce nejsou. |
+| 1.3.4 | Orientation | AA | Splněno | Stránka funguje na výšku i na šířku, orientaci nezamyká. |
+| 1.3.5 | Identify Input Purpose | AA | Nevztahuje se | Na stránce není žádný formulář ani pole pro osobní údaje. |
+| 1.4.1 | Use of Color | A | Splněno | Odkazy se odlišují i podtržením, nejen barvou. |
+| 1.4.2 | Audio Control | A | Nevztahuje se | Na stránce se nepřehrává žádný zvuk. |
+| 1.4.3 | Contrast (Minimum) | AA | Splněno | Kontrast textu a odkazů je alespoň 4,5 : 1 ve světlém i tmavém režimu (oprava `977e0b9`), Lighthouse i WAVE hlásí 0 chyb kontrastu. |
+| 1.4.4 | Resize Text | AA | Splněno | Velikosti jsou v `rem` a `em`, text jde zvětšit na 200 % bez ztráty obsahu a bez vodorovného posuvníku. |
+| 1.4.5 | Images of Text | AA | Splněno | Veškerý text je skutečný text, ilustrace neobsahují text. |
+| 1.4.10 | Reflow | AA | Splněno | Při šířce 320 px není vodorovný posuv stránky, tabulka se posouvá v obalu (oprava `2520d1f`). |
+| 1.4.11 | Non-text Contrast | AA | Splněno | Fokus má obrys s dostatečným kontrastem a okraje karet se při vyšším kontrastu zesilují, na stránce nejsou ovládací prvky bez obrysu. |
+| 1.4.12 | Text Spacing | AA | Splněno | Při zvětšených mezerách (řádek 1,5, písmena 0,12 em, slova 0,16 em) se nic neořezává ani nepřekrývá. |
+| 1.4.13 | Content on Hover or Focus | AA | Splněno | Na stránce se při najetí ani fokusu nezobrazuje žádný doplňkový obsah (tooltipy). |
 
 ### 2 Operable (ovladatelnost)
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
-| 2.1.1 | Keyboard | A | TODO | TODO |
-| 2.1.2 | No Keyboard Trap | A | TODO | TODO |
-| 2.1.4 | Character Key Shortcuts | A | TODO | TODO |
-| 2.2.1 | Timing Adjustable | A | TODO | TODO |
-| 2.2.2 | Pause, Stop, Hide | A | TODO | TODO |
-| 2.3.1 | Three Flashes or Below Threshold | A | TODO | TODO |
-| 2.4.1 | Bypass Blocks | A | TODO | TODO |
-| 2.4.2 | Page Titled | A | TODO | TODO |
-| 2.4.3 | Focus Order | A | TODO | TODO |
-| 2.4.4 | Link Purpose (In Context) | A | TODO | TODO |
-| 2.4.5 | Multiple Ways | AA | TODO | TODO |
-| 2.4.6 | Headings and Labels | AA | TODO | TODO |
-| 2.4.7 | Focus Visible | AA | TODO | TODO |
-| 2.4.11 | Focus Not Obscured (Minimum) (nové) | AA | TODO | TODO |
-| 2.5.1 | Pointer Gestures | A | TODO | TODO |
-| 2.5.2 | Pointer Cancellation | A | TODO | TODO |
-| 2.5.3 | Label in Name | A | TODO | TODO |
-| 2.5.4 | Motion Actuation | A | TODO | TODO |
-| 2.5.7 | Dragging Movements (nové) | AA | TODO | TODO |
-| 2.5.8 | Target Size (Minimum) (nové) | AA | TODO | TODO |
+| 2.1.1 | Keyboard | A | Splněno | Vše je ovladatelné klávesnicí, tabulka s posuvem má `tabindex="0"`. |
+| 2.1.2 | No Keyboard Trap | A | Splněno | Při testu klávesnicí se fokus nikde nezasekne. |
+| 2.1.4 | Character Key Shortcuts | A | Nevztahuje se | Stránka nepoužívá žádné jednoznakové klávesové zkratky. |
+| 2.2.1 | Timing Adjustable | A | Nevztahuje se | Na stránce není žádný časový limit. |
+| 2.2.2 | Pause, Stop, Hide | A | Splněno | Jediná animace karet proběhne jednou při načtení a při `prefers-reduced-motion` se vypíná; nic se nepohybuje trvale. |
+| 2.3.1 | Three Flashes or Below Threshold | A | Splněno | Na stránce nic nebliká. |
+| 2.4.1 | Bypass Blocks | A | Splněno | Skip link „Přeskočit na obsah“ vede na `main`, které je fokusovatelné (oprava `b2dc6fe`). |
+| 2.4.2 | Page Titled | A | Splněno | Stránka má `<title>` „Petr Pospíchal – osobní stránka“. |
+| 2.4.3 | Focus Order | A | Splněno | Pořadí fokusu odpovídá pořadí obsahu: skip link, navigace, obsah. |
+| 2.4.4 | Link Purpose (In Context) | A | Splněno | Odkazy v navigaci mají srozumitelný text (O mně, Projekty, Dovednosti, Kontakt) a e-mailový odkaz je popsán textem. |
+| 2.4.5 | Multiple Ways | AA | Splněno | Navigace s odkazy na všechny sekce a skip link. |
+| 2.4.6 | Headings and Labels | AA | Splněno | Nadpisy a popisky jsou stručné a popisují obsah sekcí. |
+| 2.4.7 | Focus Visible | AA | Splněno | Každý prvek má při fokusu výrazný černý obrys se žlutým halo (`:focus-visible`). |
+| 2.4.11 | Focus Not Obscured (Minimum) (nové) | AA | Splněno | Hlavička ani jiné prvky nejsou připnuté (`sticky`/`fixed`), takže fokus nic nezakrývá. |
+| 2.5.1 | Pointer Gestures | A | Nevztahuje se | Stránka nevyžaduje vícebodová ani tahová gesta. |
+| 2.5.2 | Pointer Cancellation | A | Splněno | Odkazy se aktivují standardním kliknutím (až při uvolnění tlačítka), nic se nespouští při stisku. |
+| 2.5.3 | Label in Name | A | Splněno | Viditelný text odkazů odpovídá jejich přístupnému názvu. |
+| 2.5.4 | Motion Actuation | A | Nevztahuje se | Stránka nepoužívá ovládání pohybem zařízení. |
+| 2.5.7 | Dragging Movements (nové) | AA | Nevztahuje se | Na stránce není žádná funkce vyžadující tažení. |
+| 2.5.8 | Target Size (Minimum) (nové) | AA | Splněno | Cíle klepnutí mají dostatečnou velikost a rozestupy, Lighthouse tuto kontrolu splnil. |
 
 ### 3 Understandable (srozumitelnost)
 
