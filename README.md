@@ -7,3 +7,4 @@ Osobní webová stránka Petra Pospíchala: úvod, sekce O mně, tři projekty, 
 | Pravidlo | Co se mění a proč |
 |---|---|
 | Šířka okna (`min-width`, 40em, 60em, 80em) | Rozvržení roste od telefonu po široký monitor (navigace v řádku, projekty ve třech sloupcích), aby obsah vždy seděl na obrazovku bez vodorovného posuvníku. |
+| Tmavý režim (`prefers-color-scheme: dark`) | Stránka má světlé i tmavé schéma pomocí CSS proměnných a `color-scheme`, aby se přizpůsobila nastavení uživatele, šetřila oči i posuvníky a text měl v obou schématech dostatečný kontrast. |
