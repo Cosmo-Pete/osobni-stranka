@@ -331,6 +331,26 @@ a:hover {
   }
 }
 
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg: #000000;
+    --text: #ffffff;
+    --muted: #ffffff;
+    --link: #9ec5ff;
+    --card-bg: #000000;
+    --card-solid: #000000;
+    --card-border: #ffffff;
+    --table-head: #1a1a1a;
+    --header-bg: #000000;
+    --header-text: #ffffff;
+    --focus-outline: #ffffff;
+  }
+
+  .site-header {
+    border-bottom: 0.125rem solid #ffffff;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
